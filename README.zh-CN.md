@@ -2,12 +2,12 @@
 
 [English](https://github.com/onehumanbeing) · 简体中文
 
-正在做 **Handsy**：一块 $7 的 ESP32 板子，让 AI 操作你的原装 iPhone。开源，真机实测。
+正在做 **Manina AI**：一块 $7 的 ESP32 板子，让 AI 操作你的原装 iPhone。开源，真机实测。
 
 创业者，安全背景。只关心真实世界的问题有没有被解决。
 
 [![X](https://img.shields.io/badge/X-@iamhenryyuan-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/iamhenryyuan)
-[![handsy.tech](https://img.shields.io/badge/web-handsy.tech-000000?style=flat-square)](https://handsy.tech/zh/)
+[![manina.ai](https://img.shields.io/badge/web-manina.ai-000000?style=flat-square)](https://manina.ai/zh)
 
 <p>
   <img src="https://github-stats.henry-ee1.workers.dev/api?username=onehumanbeing" alt="GitHub stats">

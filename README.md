@@ -2,12 +2,12 @@
 
 English · [简体中文](https://github.com/onehumanbeing/onehumanbeing/blob/main/README.zh-CN.md)
 
-Building **Handsy**: a $7 ESP32 board that lets AI use a real, stock iPhone. Open source, tested on real devices.
+Building **Manina AI**: a $7 ESP32 board that lets AI use a real, stock iPhone. Open source, tested on real devices.
 
 Founder with a security background. I build things that get real-world problems solved.
 
 [![X](https://img.shields.io/badge/X-@iamhenryyuan-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/iamhenryyuan)
-[![handsy.tech](https://img.shields.io/badge/web-handsy.tech-000000?style=flat-square)](https://handsy.tech)
+[![manina.ai](https://img.shields.io/badge/web-manina.ai-000000?style=flat-square)](https://manina.ai)
 
 <p>
   <img src="https://github-stats.henry-ee1.workers.dev/api?username=onehumanbeing" alt="GitHub stats">
